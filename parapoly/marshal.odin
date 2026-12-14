@@ -503,7 +503,7 @@ marshal_soa_field :: proc(s: ^Marshal_State, v: ^$T, info: SOA_Field_Info, $IDX:
 
         if int(IDX) != info.count - 1 { append(&s.buf, ',') }
         append(&s.buf, '\n')
-        fmt.println(IDX)
+        
         when IDX+1 < ir.type_struct_field_count(T) {
             return marshal_soa_field(s, v, info, IDX + 1, COM)
         } else {

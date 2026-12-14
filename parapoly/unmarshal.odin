@@ -3,13 +3,10 @@ package json_parapoly
 import "base:runtime"
 import ir "base:intrinsics"
 
-import "core:slice"
 import "core:strings"
 import "core:strconv"
 import "core:encoding/json"
 import "core:unicode/utf8"
-
-import "core:fmt"
 
 
 

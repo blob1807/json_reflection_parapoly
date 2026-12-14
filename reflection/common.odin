@@ -1,7 +1,6 @@
 package json_reflection
 
 import "base:runtime"
-import "base:intrinsics"
 import "core:unicode/utf16"
 
 

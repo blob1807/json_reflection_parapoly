@@ -7,8 +7,6 @@ import "core:strconv"
 import "core:unicode/utf8"
 import "core:unicode/utf16"
 
-import "core:fmt"
-
 
 Marshal_State :: struct {
     buf: [dynamic]u8,
