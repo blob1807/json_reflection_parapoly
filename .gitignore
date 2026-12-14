@@ -1,0 +1,7 @@
+*.exe
+*.pdb
+*.a
+*.obj
+*.rdi
+ols.json
+json_reflection_parapoly.*
